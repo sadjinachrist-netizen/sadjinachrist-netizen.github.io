@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.08"/></filter></defs>
+  <rect width="1280" height="720" fill="#F0F2F5"/>
+  <rect width="220" height="720" fill="#1A237E"/>
+  <rect width="220" height="60" fill="#151C6E"/>
+  <circle cx="30" cy="30" r="14" fill="#3949AB"/>
+  <text x="26" y="35" fill="white" font-size="13" font-weight="700">R</text>
+  <text x="52" y="36" fill="white" font-size="15" font-weight="700">ReclamiX</text>
+  <text x="20" y="95" fill="#9FA8DA" font-size="13">⬛  Dashboard</text>
+  <rect y="108" width="220" height="40" fill="#3949AB"/>
+  <text x="20" y="133" fill="white" font-size="13">🎫  Tickets</text>
+  <text x="20" y="173" fill="#9FA8DA" font-size="13">👥  Utilisateurs</text>
+  <text x="20" y="211" fill="#9FA8DA" font-size="13">📊  Statistiques</text>
+  <text x="20" y="249" fill="#9FA8DA" font-size="13">🔔  Notifications</text>
+  <rect x="220" width="1060" height="60" fill="white" filter="url(#s)"/>
+  <text x="244" y="36" fill="#1A237E" font-size="16" font-weight="700">Nouveau ticket</text>
+  <circle cx="1220" cy="30" r="18" fill="#E8EAF6"/>
+  <text x="1211" y="35" fill="#3949AB" font-size="13" font-weight="700">AU</text>
+  <!-- Breadcrumb -->
+  <text x="244" y="82" fill="#9E9E9E" font-size="12">Tickets  /  Nouveau ticket</text>
+  <!-- Form card -->
+  <rect x="240" y="95" width="680" height="600" rx="10" fill="white" filter="url(#s)"/>
+  <text x="264" y="128" fill="#212121" font-size="14" font-weight="600">Informations du ticket</text>
+  <line x1="264" y1="138" x2="896" y2="138" stroke="#F0F0F0"/>
+  <!-- Titre -->
+  <text x="264" y="166" fill="#616161" font-size="12" font-weight="600">Titre *</text>
+  <rect x="264" y="174" width="612" height="38" rx="6" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="278" y="198" fill="#212121" font-size="13">Problème de connexion au réseau WiFi</text>
+  <!-- Catégorie + Priorité -->
+  <text x="264" y="238" fill="#616161" font-size="12" font-weight="600">Catégorie *</text>
+  <text x="534" y="238" fill="#616161" font-size="12" font-weight="600">Priorité *</text>
+  <rect x="264" y="246" width="250" height="38" rx="6" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="278" y="270" fill="#212121" font-size="13">Réseau</text>
+  <text x="500" y="270" fill="#9E9E9E" font-size="14">▾</text>
+  <rect x="534" y="246" width="342" height="38" rx="6" fill="#FFEBEE" stroke="#EF9A9A" stroke-width="1"/>
+  <text x="548" y="270" fill="#C62828" font-size="13">🔴  Urgente</text>
+  <text x="858" y="270" fill="#C62828" font-size="14">▾</text>
+  <!-- Description -->
+  <text x="264" y="314" fill="#616161" font-size="12" font-weight="600">Description *</text>
+  <rect x="264" y="322" width="612" height="120" rx="6" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="278" y="346" fill="#212121" font-size="13">Depuis ce matin, impossible de se connecter au réseau WiFi</text>
+  <text x="278" y="366" fill="#212121" font-size="13">dans les bureaux du 3ème étage. Le problème touche</text>
+  <text x="278" y="386" fill="#212121" font-size="13">environ 12 postes de travail.</text>
+  <!-- Assigner à -->
+  <text x="264" y="472" fill="#616161" font-size="12" font-weight="600">Assigner à</text>
+  <rect x="264" y="480" width="612" height="38" rx="6" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="278" y="504" fill="#9E9E9E" font-size="13">Sélectionner un technicien...</text>
+  <text x="858" y="504" fill="#9E9E9E" font-size="14">▾</text>
+  <!-- Pièce jointe -->
+  <text x="264" y="548" fill="#616161" font-size="12" font-weight="600">Pièce jointe</text>
+  <rect x="264" y="556" width="612" height="60" rx="6" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="6,3"/>
+  <text x="480" y="583" fill="#9E9E9E" font-size="13" text-anchor="middle">📎  Glisser-déposer ou cliquer</text>
+  <text x="480" y="601" fill="#BDBDBD" font-size="11" text-anchor="middle">PNG, JPG, PDF — max 10 Mo</text>
+  <!-- Buttons -->
+  <rect x="264" y="640" width="120" height="38" rx="6" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="314" y="663" fill="#616161" font-size="13" text-anchor="middle">Annuler</text>
+  <rect x="400" y="640" width="160" height="38" rx="6" fill="#3949AB"/>
+  <text x="480" y="663" fill="white" font-size="13" text-anchor="middle">Soumettre le ticket</text>
+  <!-- Side info panel -->
+  <rect x="944" y="95" width="316" height="290" rx="10" fill="white" filter="url(#s)"/>
+  <text x="968" y="126" fill="#212121" font-size="13" font-weight="600">Conseils</text>
+  <line x1="968" y1="136" x2="1236" y2="136" stroke="#F0F0F0"/>
+  <text x="968" y="162" fill="#616161" font-size="12">💡 Soyez précis dans le titre</text>
+  <text x="968" y="190" fill="#616161" font-size="12">📝 Décrivez les étapes du problème</text>
+  <text x="968" y="218" fill="#616161" font-size="12">📎 Ajoutez des captures si possible</text>
+  <text x="968" y="246" fill="#616161" font-size="12">🔴 Urgent = impact critique production</text>
+  <text x="968" y="274" fill="#616161" font-size="12">🟡 Normal = gêne sans blocage total</text>
+  <!-- SLA panel -->
+  <rect x="944" y="400" width="316" height="180" rx="10" fill="#E8EAF6" filter="url(#s)"/>
+  <text x="968" y="430" fill="#1A237E" font-size="13" font-weight="600">SLA pour Urgente</text>
+  <text x="968" y="458" fill="#3949AB" font-size="12">⏱ Réponse initiale : 1 heure</text>
+  <text x="968" y="484" fill="#3949AB" font-size="12">🔧 Résolution cible : 4 heures</text>
+  <text x="968" y="510" fill="#3949AB" font-size="12">📧 Notification automatique</text>
+  <text x="968" y="536" fill="#3949AB" font-size="12">📱 Escalade si dépassement</text>
+</svg>

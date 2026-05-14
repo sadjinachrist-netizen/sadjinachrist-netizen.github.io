@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <rect width="1280" height="720" fill="#0D1117"/>
+  <rect width="1280" height="56" fill="#161B22"/>
+  <text x="30" y="20" fill="#3FB950" font-size="11" font-family="monospace">⚽  football-bot v1.4</text>
+  <text x="30" y="42" fill="white" font-size="18" font-weight="700">Top 10 Buteurs — Ligue 1 · 2025/2026</text>
+  <text x="1180" y="42" fill="#8B949E" font-size="13" text-anchor="end">J34 / 38</text>
+  <!-- Chart area -->
+  <rect x="30" y="70" width="820" height="630" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="60" y="104" fill="#8B949E" font-size="12">Nombre de buts marqués en championnat (penaltys inclus)</text>
+  <!-- Y axis labels -->
+  <text x="54" y="560" fill="#484F58" font-size="11">0</text>
+  <line x1="80" y1="554" x2="820" y2="554" stroke="#21262D"/>
+  <text x="54" y="502" fill="#484F58" font-size="11">5</text>
+  <line x1="80" y1="496" x2="820" y2="496" stroke="#21262D" stroke-dasharray="4,3"/>
+  <text x="46" y="444" fill="#484F58" font-size="11">10</text>
+  <line x1="80" y1="438" x2="820" y2="438" stroke="#21262D" stroke-dasharray="4,3"/>
+  <text x="46" y="386" fill="#484F58" font-size="11">15</text>
+  <line x1="80" y1="380" x2="820" y2="380" stroke="#21262D" stroke-dasharray="4,3"/>
+  <text x="46" y="328" fill="#484F58" font-size="11">20</text>
+  <line x1="80" y1="322" x2="820" y2="322" stroke="#21262D" stroke-dasharray="4,3"/>
+  <text x="46" y="270" fill="#484F58" font-size="11">25</text>
+  <line x1="80" y1="264" x2="820" y2="264" stroke="#21262D" stroke-dasharray="4,3"/>
+  <!-- Bars (10 players) -->
+  <!-- Bar 1: 24 buts -->
+  <rect x="95" y="266" width="56" height="288" rx="4" fill="url(#g1)"/>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3FB950"/>
+      <stop offset="100%" stop-color="#238636"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#1F6FEB"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF7B72"/>
+      <stop offset="100%" stop-color="#DA3633"/>
+    </linearGradient>
+  </defs>
+  <text x="123" y="256" fill="#3FB950" font-size="13" font-weight="700" text-anchor="middle">24</text>
+  <text x="123" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Mbappé</text>
+  <text x="123" y="594" fill="#484F58" font-size="10" text-anchor="middle">PSG</text>
+  <!-- Bar 2: 20 buts -->
+  <rect x="169" y="314" width="56" height="240" rx="4" fill="url(#g2)"/>
+  <text x="197" y="304" fill="#58A6FF" font-size="13" font-weight="700" text-anchor="middle">20</text>
+  <text x="197" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Lacazette</text>
+  <text x="197" y="594" fill="#484F58" font-size="10" text-anchor="middle">OL</text>
+  <!-- Bar 3: 17 -->
+  <rect x="243" y="350" width="56" height="204" rx="4" fill="url(#g3)"/>
+  <text x="271" y="340" fill="#FF7B72" font-size="13" font-weight="700" text-anchor="middle">17</text>
+  <text x="271" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Aubameyang</text>
+  <text x="271" y="594" fill="#484F58" font-size="10" text-anchor="middle">OM</text>
+  <!-- Bar 4: 15 -->
+  <rect x="317" y="374" width="56" height="180" rx="4" fill="#E3B341"/>
+  <text x="345" y="364" fill="#E3B341" font-size="13" font-weight="700" text-anchor="middle">15</text>
+  <text x="345" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Ben Yedder</text>
+  <text x="345" y="594" fill="#484F58" font-size="10" text-anchor="middle">MCO</text>
+  <!-- Bar 5: 13 -->
+  <rect x="391" y="398" width="56" height="156" rx="4" fill="#BC8CFF"/>
+  <text x="419" y="388" fill="#BC8CFF" font-size="13" font-weight="700" text-anchor="middle">13</text>
+  <text x="419" y="580" fill="#8B949E" font-size="10" text-anchor="middle">David</text>
+  <text x="419" y="594" fill="#484F58" font-size="10" text-anchor="middle">LIL</text>
+  <!-- Bar 6: 12 -->
+  <rect x="465" y="410" width="56" height="144" rx="4" fill="#58A6FF" opacity="0.8"/>
+  <text x="493" y="400" fill="#58A6FF" font-size="13" font-weight="700" text-anchor="middle">12</text>
+  <text x="493" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Terrier</text>
+  <text x="493" y="594" fill="#484F58" font-size="10" text-anchor="middle">STRAS</text>
+  <!-- Bar 7: 11 -->
+  <rect x="539" y="422" width="56" height="132" rx="4" fill="#3FB950" opacity="0.7"/>
+  <text x="567" y="412" fill="#3FB950" font-size="13" font-weight="700" text-anchor="middle">11</text>
+  <text x="567" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Thuram</text>
+  <text x="567" y="594" fill="#484F58" font-size="10" text-anchor="middle">LIL</text>
+  <!-- Bar 8: 10 -->
+  <rect x="613" y="434" width="56" height="120" rx="4" fill="#FF7B72" opacity="0.7"/>
+  <text x="641" y="424" fill="#FF7B72" font-size="13" font-weight="700" text-anchor="middle">10</text>
+  <text x="641" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Neymar</text>
+  <text x="641" y="594" fill="#484F58" font-size="10" text-anchor="middle">PSG</text>
+  <!-- Bar 9: 9 -->
+  <rect x="687" y="446" width="56" height="108" rx="4" fill="#E3B341" opacity="0.7"/>
+  <text x="715" y="436" fill="#E3B341" font-size="13" font-weight="700" text-anchor="middle">9</text>
+  <text x="715" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Ünder</text>
+  <text x="715" y="594" fill="#484F58" font-size="10" text-anchor="middle">OM</text>
+  <!-- Bar 10: 8 -->
+  <rect x="761" y="458" width="56" height="96" rx="4" fill="#BC8CFF" opacity="0.7"/>
+  <text x="789" y="448" fill="#BC8CFF" font-size="13" font-weight="700" text-anchor="middle">8</text>
+  <text x="789" y="580" fill="#8B949E" font-size="10" text-anchor="middle">Burak</text>
+  <text x="789" y="594" fill="#484F58" font-size="10" text-anchor="middle">OL</text>
+  <!-- Right stats panel -->
+  <rect x="868" y="70" width="382" height="630" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="896" y="108" fill="white" font-size="14" font-weight="600">Détails — Kylian Mbappé</text>
+  <rect x="896" y="116" width="56" height="22" rx="11" fill="#21262D"/>
+  <text x="904" y="131" fill="#3FB950" font-size="11">PSG · #7</text>
+  <line x1="896" y1="146" x2="1228" y2="146" stroke="#30363D"/>
+  <!-- Stats grid -->
+  <text x="896" y="174" fill="#8B949E" font-size="11">BUTS</text>
+  <text x="1000" y="174" fill="#8B949E" font-size="11">PASSES DÉC.</text>
+  <text x="1130" y="174" fill="#8B949E" font-size="11">MATCHS</text>
+  <text x="896" y="200" fill="#3FB950" font-size="28" font-weight="700">24</text>
+  <text x="1000" y="200" fill="#58A6FF" font-size="28" font-weight="700">11</text>
+  <text x="1130" y="200" fill="#C9D1D9" font-size="28" font-weight="700">32</text>
+  <line x1="896" y1="218" x2="1228" y2="218" stroke="#30363D"/>
+  <text x="896" y="244" fill="#8B949E" font-size="12">Tirs cadrés / match</text>
+  <text x="1190" y="244" fill="white" font-size="13" font-weight="600" text-anchor="end">4.2</text>
+  <rect x="896" y="250" width="300" height="6" rx="3" fill="#21262D"/>
+  <rect x="896" y="250" width="252" height="6" rx="3" fill="#3FB950"/>
+  <text x="896" y="278" fill="#8B949E" font-size="12">Dribbles réussis / match</text>
+  <text x="1190" y="278" fill="white" font-size="13" font-weight="600" text-anchor="end">3.8</text>
+  <rect x="896" y="284" width="300" height="6" rx="3" fill="#21262D"/>
+  <rect x="896" y="284" width="228" height="6" rx="3" fill="#58A6FF"/>
+  <text x="896" y="312" fill="#8B949E" font-size="12">Vitesse max (km/h)</text>
+  <text x="1190" y="312" fill="white" font-size="13" font-weight="600" text-anchor="end">36.2</text>
+  <rect x="896" y="318" width="300" height="6" rx="3" fill="#21262D"/>
+  <rect x="896" y="318" width="288" height="6" rx="3" fill="#FF7B72"/>
+  <line x1="896" y1="340" x2="1228" y2="340" stroke="#30363D"/>
+  <text x="896" y="366" fill="white" font-size="13" font-weight="600">Distribution buts</text>
+  <text x="896" y="394" fill="#8B949E" font-size="12">Pied droit</text>
+  <rect x="970" y="382" width="200" height="16" rx="8" fill="#21262D"/>
+  <rect x="970" y="382" width="150" height="16" rx="8" fill="#3FB950"/>
+  <text x="1178" y="395" fill="#3FB950" font-size="12">13</text>
+  <text x="896" y="426" fill="#8B949E" font-size="12">Pied gauche</text>
+  <rect x="970" y="414" width="200" height="16" rx="8" fill="#21262D"/>
+  <rect x="970" y="414" width="84" height="16" rx="8" fill="#58A6FF"/>
+  <text x="1178" y="427" fill="#58A6FF" font-size="12">7</text>
+  <text x="896" y="458" fill="#8B949E" font-size="12">Tête</text>
+  <rect x="970" y="446" width="200" height="16" rx="8" fill="#21262D"/>
+  <rect x="970" y="446" width="48" height="16" rx="8" fill="#E3B341"/>
+  <text x="1178" y="459" fill="#E3B341" font-size="12">4</text>
+  <line x1="896" y1="474" x2="1228" y2="474" stroke="#30363D"/>
+  <text x="896" y="500" fill="white" font-size="13" font-weight="600">Évolution buts (dernier 5 matchs)</text>
+  <text x="920" y="540" fill="#3FB950" font-size="20">⬛</text>
+  <text x="960" y="540" fill="#3FB950" font-size="20">⬛</text>
+  <text x="1000" y="540" fill="#21262D" font-size="20">⬛</text>
+  <text x="1040" y="540" fill="#3FB950" font-size="20">⬛</text>
+  <text x="1080" y="540" fill="#3FB950" font-size="20">⬛</text>
+  <text x="920" y="565" fill="#3FB950" font-size="12">1</text>
+  <text x="960" y="565" fill="#3FB950" font-size="12">2</text>
+  <text x="1000" y="565" fill="#484F58" font-size="12">0</text>
+  <text x="1040" y="565" fill="#3FB950" font-size="12">1</text>
+  <text x="1080" y="565" fill="#3FB950" font-size="12">3</text>
+  <text x="896" y="660" fill="#3FB950" font-size="11" font-family="monospace">Généré par football_bot.py · 13/05/2026</text>
+</svg>

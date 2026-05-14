@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.08"/></filter></defs>
+  <rect width="1280" height="720" fill="#F0F2F5"/>
+  <rect width="220" height="720" fill="#1A237E"/>
+  <rect width="220" height="60" fill="#151C6E"/>
+  <circle cx="30" cy="30" r="14" fill="#3949AB"/>
+  <text x="26" y="35" fill="white" font-size="13" font-weight="700">R</text>
+  <text x="52" y="36" fill="white" font-size="15" font-weight="700">ReclamiX</text>
+  <text x="20" y="95" fill="#9FA8DA" font-size="13">⬛  Dashboard</text>
+  <rect y="108" width="220" height="40" fill="#3949AB"/>
+  <text x="20" y="133" fill="white" font-size="13">🎫  Tickets</text>
+  <text x="20" y="173" fill="#9FA8DA" font-size="13">👥  Utilisateurs</text>
+  <text x="20" y="211" fill="#9FA8DA" font-size="13">📊  Statistiques</text>
+  <text x="20" y="249" fill="#9FA8DA" font-size="13">🔔  Notifications</text>
+  <text x="20" y="287" fill="#9FA8DA" font-size="13">⚙️  Paramètres</text>
+  <rect x="220" width="1060" height="60" fill="white" filter="url(#s)"/>
+  <text x="244" y="36" fill="#1A237E" font-size="16" font-weight="700">Gestion des tickets</text>
+  <circle cx="1220" cy="30" r="18" fill="#E8EAF6"/>
+  <text x="1211" y="35" fill="#3949AB" font-size="13" font-weight="700">AU</text>
+  <!-- Filter bar -->
+  <rect x="240" y="75" width="1020" height="56" rx="10" fill="white" filter="url(#s)"/>
+  <rect x="260" y="89" width="200" height="28" rx="6" fill="#F5F5F5"/>
+  <text x="275" y="108" fill="#9E9E9E" font-size="12">🔍  Rechercher...</text>
+  <rect x="480" y="89" width="120" height="28" rx="6" fill="#F5F5F5"/>
+  <text x="495" y="108" fill="#9E9E9E" font-size="12">Statut ▼</text>
+  <rect x="616" y="89" width="120" height="28" rx="6" fill="#F5F5F5"/>
+  <text x="631" y="108" fill="#9E9E9E" font-size="12">Priorité ▼</text>
+  <rect x="752" y="89" width="120" height="28" rx="6" fill="#F5F5F5"/>
+  <text x="767" y="108" fill="#9E9E9E" font-size="12">Catégorie ▼</text>
+  <rect x="1160" y="87" width="80" height="30" rx="6" fill="#3949AB"/>
+  <text x="1173" y="107" fill="white" font-size="12">+ Nouveau</text>
+  <!-- Table -->
+  <rect x="240" y="145" width="1020" height="555" rx="10" fill="white" filter="url(#s)"/>
+  <rect x="240" y="145" width="1020" height="40" rx="0" fill="#F8F9FA"/>
+  <text x="260" y="170" fill="#757575" font-size="11" font-weight="600">☐</text>
+  <text x="285" y="170" fill="#757575" font-size="11" font-weight="600">ID</text>
+  <text x="330" y="170" fill="#757575" font-size="11" font-weight="600">TITRE</text>
+  <text x="580" y="170" fill="#757575" font-size="11" font-weight="600">ASSIGNÉ À</text>
+  <text x="700" y="170" fill="#757575" font-size="11" font-weight="600">PRIORITÉ</text>
+  <text x="790" y="170" fill="#757575" font-size="11" font-weight="600">STATUT</text>
+  <text x="890" y="170" fill="#757575" font-size="11" font-weight="600">CRÉÉ LE</text>
+  <text x="990" y="170" fill="#757575" font-size="11" font-weight="600">ACTIONS</text>
+
+  <!-- 7 rows -->
+  <line x1="240" y1="185" x2="1260" y2="185" stroke="#F0F0F0"/>
+  <text x="260" y="208" fill="#BDBDBD" font-size="12">☐</text>
+  <text x="285" y="208" fill="#BDBDBD" font-size="12">#1042</text>
+  <text x="330" y="208" fill="#212121" font-size="12">Problème connexion réseau bureau 3</text>
+  <circle cx="695" cy="201" r="10" fill="#E3F2FD"/><text x="690" y="205" fill="#1565C0" font-size="9">KD</text>
+  <text x="710" y="208" fill="#616161" font-size="12">K. Diabaté</text>
+  <rect x="790" y="195" width="56" height="20" rx="10" fill="#FFEBEE"/>
+  <text x="802" y="209" fill="#C62828" font-size="11">Urgent</text>
+  <rect x="870" y="195" width="72" height="20" rx="10" fill="#FFF3E0"/>
+  <text x="878" y="209" fill="#E65100" font-size="11">En attente</text>
+  <text x="970" y="208" fill="#BDBDBD" font-size="12">12/05/2026</text>
+  <text x="1070" y="208" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+
+  <line x1="240" y1="221" x2="1260" y2="221" stroke="#F0F0F0"/>
+  <text x="260" y="244" fill="#BDBDBD" font-size="12">☐</text>
+  <text x="285" y="244" fill="#BDBDBD" font-size="12">#1041</text>
+  <text x="330" y="244" fill="#212121" font-size="12">Mise à jour logiciel comptabilité</text>
+  <circle cx="695" cy="237" r="10" fill="#F3E5F5"/><text x="690" y="241" fill="#6A1B9A" font-size="9">AM</text>
+  <text x="710" y="244" fill="#616161" font-size="12">A. Mensah</text>
+  <rect x="790" y="231" width="60" height="20" rx="10" fill="#E3F2FD"/>
+  <text x="798" y="245" fill="#1565C0" font-size="11">Normale</text>
+  <rect x="870" y="231" width="64" height="20" rx="10" fill="#E3F2FD"/>
+  <text x="880" y="245" fill="#1565C0" font-size="11">En cours</text>
+  <text x="970" y="244" fill="#BDBDBD" font-size="12">11/05/2026</text>
+  <text x="1070" y="244" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+
+  <line x1="240" y1="257" x2="1260" y2="257" stroke="#F0F0F0"/>
+  <text x="285" y="280" fill="#BDBDBD" font-size="12">#1040</text>
+  <text x="330" y="280" fill="#212121" font-size="12">Imprimante hors service — Bureau 204</text>
+  <circle cx="695" cy="273" r="10" fill="#E8F5E9"/><text x="690" y="277" fill="#2E7D32" font-size="9">ST</text>
+  <text x="710" y="280" fill="#616161" font-size="12">S. Togbé</text>
+  <rect x="790" y="267" width="56" height="20" rx="10" fill="#F3E5F5"/>
+  <text x="800" y="281" fill="#6A1B9A" font-size="11">Élevée</text>
+  <rect x="870" y="267" width="52" height="20" rx="10" fill="#E8F5E9"/>
+  <text x="878" y="281" fill="#2E7D32" font-size="11">Résolu</text>
+  <text x="970" y="280" fill="#BDBDBD" font-size="12">10/05/2026</text>
+  <text x="1070" y="280" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+
+  <line x1="240" y1="293" x2="1260" y2="293" stroke="#F0F0F0"/>
+  <text x="285" y="316" fill="#BDBDBD" font-size="12">#1039</text>
+  <text x="330" y="316" fill="#212121" font-size="12">Accès refusé — Portail RH</text>
+  <circle cx="695" cy="309" r="10" fill="#FFF3E0"/><text x="690" y="313" fill="#E65100" font-size="9">BK</text>
+  <text x="710" y="316" fill="#616161" font-size="12">B. Koffi</text>
+  <rect x="790" y="303" width="56" height="20" rx="10" fill="#FFEBEE"/>
+  <text x="802" y="317" fill="#C62828" font-size="11">Urgent</text>
+  <rect x="870" y="303" width="64" height="20" rx="10" fill="#E3F2FD"/>
+  <text x="880" y="317" fill="#1565C0" font-size="11">En cours</text>
+  <text x="970" y="316" fill="#BDBDBD" font-size="12">09/05/2026</text>
+  <text x="1070" y="316" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+
+  <line x1="240" y1="329" x2="1260" y2="329" stroke="#F0F0F0"/>
+  <text x="285" y="352" fill="#BDBDBD" font-size="12">#1038</text>
+  <text x="330" y="352" fill="#212121" font-size="12">Création compte — Service Marketing</text>
+  <circle cx="695" cy="345" r="10" fill="#E8EAF6"/><text x="690" y="349" fill="#3949AB" font-size="9">LD</text>
+  <text x="710" y="352" fill="#616161" font-size="12">L. Dossou</text>
+  <rect x="790" y="339" width="60" height="20" rx="10" fill="#E3F2FD"/>
+  <text x="798" y="353" fill="#1565C0" font-size="11">Normale</text>
+  <rect x="870" y="339" width="52" height="20" rx="10" fill="#E8F5E9"/>
+  <text x="878" y="353" fill="#2E7D32" font-size="11">Résolu</text>
+  <text x="970" y="352" fill="#BDBDBD" font-size="12">08/05/2026</text>
+  <text x="1070" y="352" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+
+  <line x1="240" y1="365" x2="1260" y2="365" stroke="#F0F0F0"/>
+  <text x="285" y="388" fill="#BDBDBD" font-size="12">#1037</text>
+  <text x="330" y="388" fill="#212121" font-size="12">Écran cassé — Poste DG</text>
+  <circle cx="695" cy="381" r="10" fill="#FFEBEE"/><text x="690" y="385" fill="#C62828" font-size="9">FA</text>
+  <text x="710" y="388" fill="#616161" font-size="12">F. Agbo</text>
+  <rect x="790" y="375" width="56" height="20" rx="10" fill="#FFEBEE"/>
+  <text x="802" y="389" fill="#C62828" font-size="11">Urgent</text>
+  <rect x="870" y="375" width="72" height="20" rx="10" fill="#FFF3E0"/>
+  <text x="878" y="389" fill="#E65100" font-size="11">En attente</text>
+  <text x="970" y="388" fill="#BDBDBD" font-size="12">07/05/2026</text>
+  <text x="1070" y="388" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+
+  <line x1="240" y1="401" x2="1260" y2="401" stroke="#F0F0F0"/>
+  <text x="285" y="424" fill="#BDBDBD" font-size="12">#1036</text>
+  <text x="330" y="424" fill="#212121" font-size="12">VPN ne fonctionne plus — télétravail</text>
+  <circle cx="695" cy="417" r="10" fill="#E8F5E9"/><text x="690" y="421" fill="#2E7D32" font-size="9">MN</text>
+  <text x="710" y="424" fill="#616161" font-size="12">M. Ndiaye</text>
+  <rect x="790" y="411" width="56" height="20" rx="10" fill="#F3E5F5"/>
+  <text x="800" y="425" fill="#6A1B9A" font-size="11">Élevée</text>
+  <rect x="870" y="411" width="64" height="20" rx="10" fill="#E3F2FD"/>
+  <text x="880" y="425" fill="#1565C0" font-size="11">En cours</text>
+  <text x="970" y="424" fill="#BDBDBD" font-size="12">06/05/2026</text>
+  <text x="1070" y="424" fill="#1976D2" font-size="12">✏️ 👁 🗑</text>
+  <!-- Pagination -->
+  <text x="260" y="690" fill="#9E9E9E" font-size="12">Affichage 1-7 sur 247 résultats</text>
+  <rect x="1090" y="670" width="32" height="28" rx="4" fill="#F5F5F5"/>
+  <text x="1100" y="688" fill="#616161" font-size="13">‹</text>
+  <rect x="1128" y="670" width="32" height="28" rx="4" fill="#3949AB"/>
+  <text x="1138" y="688" fill="white" font-size="12">1</text>
+  <rect x="1166" y="670" width="32" height="28" rx="4" fill="#F5F5F5"/>
+  <text x="1176" y="688" fill="#616161" font-size="12">2</text>
+  <rect x="1204" y="670" width="32" height="28" rx="4" fill="#F5F5F5"/>
+  <text x="1214" y="688" fill="#616161" font-size="12">›</text>
+</svg>

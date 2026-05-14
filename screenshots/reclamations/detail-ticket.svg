@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.08"/></filter></defs>
+  <rect width="1280" height="720" fill="#F0F2F5"/>
+  <rect width="220" height="720" fill="#1A237E"/>
+  <rect width="220" height="60" fill="#151C6E"/>
+  <circle cx="30" cy="30" r="14" fill="#3949AB"/>
+  <text x="26" y="35" fill="white" font-size="13" font-weight="700">R</text>
+  <text x="52" y="36" fill="white" font-size="15" font-weight="700">ReclamiX</text>
+  <text x="20" y="95" fill="#9FA8DA" font-size="13">⬛  Dashboard</text>
+  <rect y="108" width="220" height="40" fill="#3949AB"/>
+  <text x="20" y="133" fill="white" font-size="13">🎫  Tickets</text>
+  <text x="20" y="173" fill="#9FA8DA" font-size="13">👥  Utilisateurs</text>
+  <text x="20" y="211" fill="#9FA8DA" font-size="13">📊  Statistiques</text>
+  <rect x="220" width="1060" height="60" fill="white" filter="url(#s)"/>
+  <text x="244" y="36" fill="#1A237E" font-size="16" font-weight="700">Ticket #1042</text>
+  <rect x="320" y="18" width="72" height="24" rx="12" fill="#FFEBEE"/>
+  <text x="330" y="34" fill="#C62828" font-size="11">🔴 Urgent</text>
+  <rect x="404" y="18" width="80" height="24" rx="12" fill="#FFF3E0"/>
+  <text x="413" y="34" fill="#E65100" font-size="11">En attente</text>
+  <circle cx="1220" cy="30" r="18" fill="#E8EAF6"/>
+  <text x="1211" y="35" fill="#3949AB" font-size="13" font-weight="700">AU</text>
+  <!-- Main content -->
+  <rect x="240" y="75" width="700" height="625" rx="10" fill="white" filter="url(#s)"/>
+  <text x="264" y="108" fill="#212121" font-size="15" font-weight="700">Problème connexion réseau bureau 3</text>
+  <text x="264" y="128" fill="#9E9E9E" font-size="12">Créé le 12/05/2026 à 08:34 par Kofi Mensah</text>
+  <line x1="264" y1="140" x2="916" y2="140" stroke="#F0F0F0"/>
+  <text x="264" y="164" fill="#212121" font-size="13" font-weight="600">Description</text>
+  <text x="264" y="186" fill="#616161" font-size="13">Depuis ce matin, impossible de se connecter au</text>
+  <text x="264" y="204" fill="#616161" font-size="13">réseau WiFi dans les bureaux du 3ème étage.</text>
+  <text x="264" y="222" fill="#616161" font-size="13">Le problème touche environ 12 postes de travail.</text>
+  <text x="264" y="240" fill="#616161" font-size="13">Les équipements réseau semblent sous tension.</text>
+  <line x1="264" y1="256" x2="916" y2="256" stroke="#F0F0F0"/>
+  <!-- Timeline -->
+  <text x="264" y="280" fill="#212121" font-size="13" font-weight="600">Historique</text>
+  <!-- Event 1 -->
+  <circle cx="272" cy="306" r="6" fill="#3949AB"/>
+  <line x1="272" y1="312" x2="272" y2="348" stroke="#E0E0E0" stroke-width="2"/>
+  <text x="290" y="304" fill="#616161" font-size="12">Ticket créé par Kofi Mensah</text>
+  <text x="290" y="320" fill="#BDBDBD" font-size="11">12/05/2026 — 08:34</text>
+  <!-- Event 2 -->
+  <circle cx="272" cy="360" r="6" fill="#FB8C00"/>
+  <line x1="272" y1="366" x2="272" y2="402" stroke="#E0E0E0" stroke-width="2"/>
+  <text x="290" y="358" fill="#616161" font-size="12">Assigné à K. Diabaté (équipe réseau)</text>
+  <text x="290" y="374" fill="#BDBDBD" font-size="11">12/05/2026 — 09:12</text>
+  <!-- Event 3 -->
+  <circle cx="272" cy="414" r="6" fill="#1E88E5"/>
+  <line x1="272" y1="420" x2="272" y2="456" stroke="#E0E0E0" stroke-width="2"/>
+  <text x="290" y="412" fill="#616161" font-size="12">Commentaire ajouté : "Vérification switch en cours"</text>
+  <text x="290" y="428" fill="#BDBDBD" font-size="11">12/05/2026 — 10:05</text>
+  <!-- Event 4 pending -->
+  <circle cx="272" cy="468" r="6" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="2"/>
+  <text x="290" y="466" fill="#BDBDBD" font-size="12">En attente de résolution...</text>
+  <!-- Comment box -->
+  <line x1="264" y1="500" x2="916" y2="500" stroke="#F0F0F0"/>
+  <text x="264" y="524" fill="#212121" font-size="13" font-weight="600">Ajouter un commentaire</text>
+  <rect x="264" y="532" width="612" height="80" rx="6" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="278" y="556" fill="#9E9E9E" font-size="12">Écrire un commentaire...</text>
+  <rect x="264" y="624" width="120" height="34" rx="6" fill="#3949AB"/>
+  <text x="314" y="646" fill="white" font-size="12" text-anchor="middle">Envoyer</text>
+  <rect x="396" y="624" width="140" height="34" rx="6" fill="#E8F5E9" stroke="#A5D6A7" stroke-width="1"/>
+  <text x="466" y="646" fill="#2E7D32" font-size="12" text-anchor="middle">✅ Marquer résolu</text>
+  <!-- Side info -->
+  <rect x="960" y="75" width="300" height="625" rx="10" fill="white" filter="url(#s)"/>
+  <text x="984" y="108" fill="#212121" font-size="13" font-weight="600">Détails</text>
+  <line x1="984" y1="118" x2="1236" y2="118" stroke="#F0F0F0"/>
+  <text x="984" y="144" fill="#9E9E9E" font-size="11">STATUT</text>
+  <rect x="984" y="152" width="80" height="22" rx="11" fill="#FFF3E0"/>
+  <text x="992" y="167" fill="#E65100" font-size="11">En attente</text>
+  <text x="984" y="200" fill="#9E9E9E" font-size="11">PRIORITÉ</text>
+  <rect x="984" y="208" width="70" height="22" rx="11" fill="#FFEBEE"/>
+  <text x="995" y="223" fill="#C62828" font-size="11">Urgente</text>
+  <text x="984" y="256" fill="#9E9E9E" font-size="11">CATÉGORIE</text>
+  <text x="984" y="274" fill="#212121" font-size="13">Réseau</text>
+  <text x="984" y="312" fill="#9E9E9E" font-size="11">ASSIGNÉ À</text>
+  <circle cx="990" cy="332" r="12" fill="#E3F2FD"/>
+  <text x="984" y="337" fill="#1565C0" font-size="10">KD</text>
+  <text x="1008" y="336" fill="#212121" font-size="13">K. Diabaté</text>
+  <text x="984" y="370" fill="#9E9E9E" font-size="11">CRÉÉ LE</text>
+  <text x="984" y="388" fill="#212121" font-size="13">12/05/2026 08:34</text>
+  <text x="984" y="424" fill="#9E9E9E" font-size="11">SLA</text>
+  <rect x="984" y="432" width="220" height="4" rx="2" fill="#F0F0F0"/>
+  <rect x="984" y="432" width="100" height="4" rx="2" fill="#FB8C00"/>
+  <text x="984" y="452" fill="#FB8C00" font-size="11">2h30 / 4h cible</text>
+  <text x="984" y="488" fill="#9E9E9E" font-size="11">TAGS</text>
+  <rect x="984" y="496" width="52" height="22" rx="11" fill="#E3F2FD"/>
+  <text x="990" y="511" fill="#1565C0" font-size="11">réseau</text>
+  <rect x="1044" y="496" width="48" height="22" rx="11" fill="#F3E5F5"/>
+  <text x="1050" y="511" fill="#6A1B9A" font-size="11">wifi</text>
+</svg>

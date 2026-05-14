@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Courier New',monospace">
+  <rect width="1280" height="720" fill="#0D1117"/>
+  <!-- Window chrome -->
+  <rect width="1280" height="36" fill="#161B22"/>
+  <circle cx="20" cy="18" r="7" fill="#FF5F57"/>
+  <circle cx="42" cy="18" r="7" fill="#FEBC2E"/>
+  <circle cx="64" cy="18" r="7" fill="#28C840"/>
+  <text x="580" y="23" fill="#8B949E" font-size="12" text-anchor="middle">football_bot.py — Python 3.11</text>
+  <!-- Terminal content -->
+  <text x="24" y="68" fill="#8B949E" font-size="13">$ python football_bot.py --league ligue1 --saison 2025-2026</text>
+  <text x="24" y="98" fill="#3FB950" font-size="13">✓  Connexion à l'API football-data.org</text>
+  <text x="24" y="118" fill="#3FB950" font-size="13">✓  Authentification réussie (token valide)</text>
+  <text x="24" y="138" fill="#58A6FF" font-size="13">→  Récupération des données Ligue 1 2025/2026...</text>
+  <text x="24" y="158" fill="#8B949E" font-size="13">   Matchs chargés    : 380</text>
+  <text x="24" y="178" fill="#8B949E" font-size="13">   Équipes           : 20</text>
+  <text x="24" y="198" fill="#8B949E" font-size="13">   Joueurs           : 512</text>
+  <text x="24" y="218" fill="#58A6FF" font-size="13">→  Calcul des statistiques en cours...</text>
+  <!-- Progress bar -->
+  <rect x="24" y="232" width="500" height="16" rx="8" fill="#21262D"/>
+  <rect x="24" y="232" width="420" height="16" rx="8" fill="#1F6FEB"/>
+  <text x="534" y="245" fill="#8B949E" font-size="12">84%</text>
+  <text x="24" y="268" fill="#3FB950" font-size="13">✓  Buteurs calculés       (512 joueurs analysés)</text>
+  <text x="24" y="288" fill="#3FB950" font-size="13">✓  Classement mis à jour  (J34 / 38)</text>
+  <text x="24" y="308" fill="#3FB950" font-size="13">✓  Statistiques équipes   (attaque / défense / possession)</text>
+  <text x="24" y="328" fill="#58A6FF" font-size="13">→  Génération du rapport JSON...</text>
+  <text x="24" y="360" fill="#E3B341" font-size="13">⚠  3 matchs sans score disponible (reportés)</text>
+  <text x="24" y="390" fill="#3FB950" font-size="13">✓  Rapport exporté → ./output/rapport_ligue1_J34.json</text>
+  <text x="24" y="410" fill="#3FB950" font-size="13">✓  Graphiques PNG générés dans ./output/charts/</text>
+  <!-- Summary table -->
+  <rect x="24" y="430" width="700" height="200" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="44" y="456" fill="#58A6FF" font-size="13">┌─ RÉSUMÉ D'ANALYSE ─────────────────────────────────────────┐</text>
+  <text x="44" y="476" fill="#8B949E" font-size="13">│  Journée analysée       :  J34 / 38                        │</text>
+  <text x="44" y="496" fill="#8B949E" font-size="13">│  Meilleur buteur        :  K. Mbappé  (24 buts)            │</text>
+  <text x="44" y="516" fill="#8B949E" font-size="13">│  Leader classement      :  PSG  (82 pts)                   │</text>
+  <text x="44" y="536" fill="#8B949E" font-size="13">│  Meilleure attaque      :  PSG  (87 buts)                  │</text>
+  <text x="44" y="556" fill="#8B949E" font-size="13">│  Meilleure défense      :  Monaco  (22 encaissés)          │</text>
+  <text x="44" y="576" fill="#8B949E" font-size="13">│  Temps d'exécution      :  3.24s                           │</text>
+  <text x="44" y="596" fill="#58A6FF" font-size="13">└────────────────────────────────────────────────────────────┘</text>
+  <!-- Cursor -->
+  <text x="24" y="648" fill="#3FB950" font-size="13">$ <rect x="38" y="635" width="9" height="16" fill="#3FB950" opacity="0.8"/></text>
+  <rect x="38" y="635" width="9" height="16" fill="#3FB950" opacity="0.7"/>
+</svg>

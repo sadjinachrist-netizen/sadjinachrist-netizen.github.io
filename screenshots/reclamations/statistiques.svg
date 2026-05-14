@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.08"/></filter></defs>
+  <rect width="1280" height="720" fill="#F0F2F5"/>
+  <rect width="220" height="720" fill="#1A237E"/>
+  <rect width="220" height="60" fill="#151C6E"/>
+  <circle cx="30" cy="30" r="14" fill="#3949AB"/>
+  <text x="26" y="35" fill="white" font-size="13" font-weight="700">R</text>
+  <text x="52" y="36" fill="white" font-size="15" font-weight="700">ReclamiX</text>
+  <text x="20" y="95" fill="#9FA8DA" font-size="13">⬛  Dashboard</text>
+  <text x="20" y="133" fill="#9FA8DA" font-size="13">🎫  Tickets</text>
+  <text x="20" y="173" fill="#9FA8DA" font-size="13">👥  Utilisateurs</text>
+  <rect y="184" width="220" height="40" fill="#3949AB"/>
+  <text x="20" y="209" fill="white" font-size="13">📊  Statistiques</text>
+  <text x="20" y="249" fill="#9FA8DA" font-size="13">🔔  Notifications</text>
+  <rect x="220" width="1060" height="60" fill="white" filter="url(#s)"/>
+  <text x="244" y="36" fill="#1A237E" font-size="16" font-weight="700">Statistiques</text>
+  <rect x="900" y="16" width="100" height="28" rx="6" fill="#F5F5F5"/>
+  <text x="920" y="34" fill="#616161" font-size="12">Ce mois ▾</text>
+  <circle cx="1220" cy="30" r="18" fill="#E8EAF6"/>
+  <text x="1211" y="35" fill="#3949AB" font-size="13" font-weight="700">AU</text>
+  <!-- Bar chart — tickets par semaine -->
+  <rect x="240" y="75" width="640" height="310" rx="10" fill="white" filter="url(#s)"/>
+  <text x="264" y="106" fill="#212121" font-size="13" font-weight="600">Tickets par semaine</text>
+  <!-- Y axis -->
+  <line x1="290" y1="120" x2="290" y2="340" stroke="#F0F0F0" stroke-width="1"/>
+  <text x="274" y="124" fill="#BDBDBD" font-size="10">50</text>
+  <line x1="290" y1="175" x2="840" y2="175" stroke="#F0F0F0" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="274" y="179" fill="#BDBDBD" font-size="10">35</text>
+  <line x1="290" y1="230" x2="840" y2="230" stroke="#F0F0F0" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="274" y="234" fill="#BDBDBD" font-size="10">20</text>
+  <line x1="290" y1="285" x2="840" y2="285" stroke="#F0F0F0" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="274" y="289" fill="#BDBDBD" font-size="10">5</text>
+  <!-- Bars: S1-S5 -->
+  <rect x="320" y="175" width="60" height="165" rx="4" fill="#3949AB" opacity="0.8"/>
+  <text x="350" y="354" fill="#9E9E9E" font-size="11" text-anchor="middle">S1</text>
+  <text x="350" y="168" fill="#3949AB" font-size="11" text-anchor="middle">45</text>
+  <rect x="420" y="208" width="60" height="132" rx="4" fill="#3949AB" opacity="0.8"/>
+  <text x="450" y="354" fill="#9E9E9E" font-size="11" text-anchor="middle">S2</text>
+  <text x="450" y="201" fill="#3949AB" font-size="11" text-anchor="middle">36</text>
+  <rect x="520" y="196" width="60" height="144" rx="4" fill="#3949AB" opacity="0.8"/>
+  <text x="550" y="354" fill="#9E9E9E" font-size="11" text-anchor="middle">S3</text>
+  <text x="550" y="189" fill="#3949AB" font-size="11" text-anchor="middle">39</text>
+  <rect x="620" y="185" width="60" height="155" rx="4" fill="#1E88E5"/>
+  <text x="650" y="354" fill="#9E9E9E" font-size="11" text-anchor="middle">S4</text>
+  <text x="650" y="178" fill="#1E88E5" font-size="11" text-anchor="middle">42</text>
+  <rect x="720" y="221" width="60" height="119" rx="4" fill="#43A047" opacity="0.8"/>
+  <text x="750" y="354" fill="#9E9E9E" font-size="11" text-anchor="middle">S5</text>
+  <text x="750" y="214" fill="#43A047" font-size="11" text-anchor="middle">32</text>
+  <!-- Legend -->
+  <rect x="264" y="362" width="12" height="12" rx="2" fill="#3949AB" opacity="0.8"/>
+  <text x="282" y="372" fill="#616161" font-size="11">Nouvelles réclamations</text>
+  <rect x="450" y="362" width="12" height="12" rx="2" fill="#43A047" opacity="0.8"/>
+  <text x="468" y="372" fill="#616161" font-size="11">Résolues</text>
+
+  <!-- Pie chart — par catégorie -->
+  <rect x="900" y="75" width="360" height="310" rx="10" fill="white" filter="url(#s)"/>
+  <text x="924" y="106" fill="#212121" font-size="13" font-weight="600">Par catégorie</text>
+  <circle cx="1080" cy="220" r="85" fill="none" stroke="#E8EAF6" stroke-width="28"/>
+  <circle cx="1080" cy="220" r="85" fill="none" stroke="#3949AB" stroke-width="28" stroke-dasharray="160 374" stroke-dashoffset="66" transform="rotate(-90 1080 220)"/>
+  <circle cx="1080" cy="220" r="85" fill="none" stroke="#FB8C00" stroke-width="28" stroke-dasharray="92 342" stroke-dashoffset="-94" transform="rotate(-90 1080 220)"/>
+  <circle cx="1080" cy="220" r="85" fill="none" stroke="#43A047" stroke-width="28" stroke-dasharray="66 308" stroke-dashoffset="-186" transform="rotate(-90 1080 220)"/>
+  <circle cx="1080" cy="220" r="85" fill="none" stroke="#E53935" stroke-width="28" stroke-dasharray="56 318" stroke-dashoffset="-252" transform="rotate(-90 1080 220)"/>
+  <text x="1062" y="214" fill="#424242" font-size="14" font-weight="700">247</text>
+  <text x="1057" y="232" fill="#9E9E9E" font-size="11">tickets</text>
+  <rect x="924" y="328" width="10" height="10" rx="2" fill="#3949AB"/>
+  <text x="940" y="337" fill="#616161" font-size="11">Réseau 43%</text>
+  <rect x="1020" y="328" width="10" height="10" rx="2" fill="#FB8C00"/>
+  <text x="1036" y="337" fill="#616161" font-size="11">Logiciel 25%</text>
+  <rect x="1110" y="328" width="10" height="10" rx="2" fill="#43A047"/>
+  <text x="1126" y="337" fill="#616161" font-size="11">Matériel 18%</text>
+  <rect x="1200" y="328" width="10" height="10" rx="2" fill="#E53935"/>
+  <text x="1216" y="337" fill="#616161" font-size="11">Autres</text>
+
+  <!-- Temps moyen résolution -->
+  <rect x="240" y="400" width="300" height="290" rx="10" fill="white" filter="url(#s)"/>
+  <text x="264" y="432" fill="#212121" font-size="13" font-weight="600">Temps moyen résolution</text>
+  <text x="300" y="510" fill="#3949AB" font-size="48" font-weight="700" text-anchor="middle">3.2h</text>
+  <text x="300" y="534" fill="#9E9E9E" font-size="12" text-anchor="middle">moyenne globale</text>
+  <rect x="264" y="560" width="212" height="6" rx="3" fill="#F0F0F0"/>
+  <rect x="264" y="560" width="120" height="6" rx="3" fill="#43A047"/>
+  <text x="264" y="582" fill="#43A047" font-size="11">Cible : 4h ✓</text>
+
+  <!-- Top agents -->
+  <rect x="560" y="400" width="700" height="290" rx="10" fill="white" filter="url(#s)"/>
+  <text x="584" y="432" fill="#212121" font-size="13" font-weight="600">Top agents</text>
+  <line x1="584" y1="442" x2="1236" y2="442" stroke="#F0F0F0"/>
+  <text x="584" y="466" fill="#757575" font-size="11">AGENT</text>
+  <text x="800" y="466" fill="#757575" font-size="11">RÉSOLUS</text>
+  <text x="900" y="466" fill="#757575" font-size="11">MOY. RÉS.</text>
+  <text x="1040" y="466" fill="#757575" font-size="11">SATISFACTION</text>
+  <!-- Rows -->
+  <text x="584" y="496" fill="#9E9E9E" font-size="12">🥇</text>
+  <circle cx="610" cy="490" r="12" fill="#E8EAF6"/>
+  <text x="604" y="495" fill="#3949AB" font-size="10">KD</text>
+  <text x="628" y="496" fill="#212121" font-size="13">K. Diabaté</text>
+  <text x="820" y="496" fill="#212121" font-size="13">42</text>
+  <text x="900" y="496" fill="#43A047" font-size="13">2.1h</text>
+  <text x="1040" y="496" fill="#212121" font-size="13">⭐⭐⭐⭐⭐ 4.9</text>
+
+  <text x="584" y="530" fill="#9E9E9E" font-size="12">🥈</text>
+  <circle cx="610" cy="524" r="12" fill="#F3E5F5"/>
+  <text x="604" y="529" fill="#6A1B9A" font-size="10">AM</text>
+  <text x="628" y="530" fill="#212121" font-size="13">A. Mensah</text>
+  <text x="820" y="530" fill="#212121" font-size="13">38</text>
+  <text x="900" y="530" fill="#43A047" font-size="13">2.8h</text>
+  <text x="1040" y="530" fill="#212121" font-size="13">⭐⭐⭐⭐⭐ 4.7</text>
+
+  <text x="584" y="564" fill="#9E9E9E" font-size="12">🥉</text>
+  <circle cx="610" cy="558" r="12" fill="#E8F5E9"/>
+  <text x="604" y="563" fill="#2E7D32" font-size="10">ST</text>
+  <text x="628" y="564" fill="#212121" font-size="13">S. Togbé</text>
+  <text x="820" y="564" fill="#212121" font-size="13">31</text>
+  <text x="900" y="564" fill="#FB8C00" font-size="13">3.5h</text>
+  <text x="1040" y="564" fill="#212121" font-size="13">⭐⭐⭐⭐ 4.4</text>
+</svg>

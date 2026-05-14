@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <rect width="1280" height="720" fill="#0D1117"/>
+  <rect width="1280" height="56" fill="#161B22"/>
+  <text x="30" y="20" fill="#3FB950" font-size="11" font-family="monospace">⚽  football-bot v1.4</text>
+  <text x="30" y="42" fill="white" font-size="18" font-weight="700">Statistiques équipes — Ligue 1 · 2025/2026</text>
+  <!-- PSG Card -->
+  <rect x="30" y="70" width="390" height="300" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <rect x="30" y="70" width="390" height="48" rx="10" fill="#21262D"/>
+  <circle cx="60" cy="94" r="16" fill="#003087"/>
+  <text x="53" y="99" fill="white" font-size="9" font-weight="700">PSG</text>
+  <text x="86" y="98" fill="white" font-size="15" font-weight="700">Paris Saint-Germain</text>
+  <rect x="340" y="80" width="62" height="22" rx="11" fill="#3FB950" opacity="0.2"/>
+  <text x="346" y="95" fill="#3FB950" font-size="11">1er · 82pts</text>
+  <text x="54" y="148" fill="#8B949E" font-size="11">BUTS MARQUÉS</text>
+  <text x="54" y="174" fill="#3FB950" font-size="28" font-weight="700">87</text>
+  <text x="140" y="148" fill="#8B949E" font-size="11">BUTS ENCAISSÉS</text>
+  <text x="140" y="174" fill="#E53935" font-size="28" font-weight="700">28</text>
+  <text x="240" y="148" fill="#8B949E" font-size="11">POSSESSION</text>
+  <text x="240" y="174" fill="#58A6FF" font-size="28" font-weight="700">62%</text>
+  <text x="54" y="210" fill="#8B949E" font-size="11">Tirs / match</text>
+  <rect x="54" y="218" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="54" y="218" width="162" height="8" rx="4" fill="#3FB950"/>
+  <text x="242" y="227" fill="#3FB950" font-size="11">18.2</text>
+  <text x="54" y="248" fill="#8B949E" font-size="11">Passes réussies / match</text>
+  <rect x="54" y="256" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="54" y="256" width="170" height="8" rx="4" fill="#58A6FF"/>
+  <text x="242" y="265" fill="#58A6FF" font-size="11">562</text>
+  <text x="54" y="286" fill="#8B949E" font-size="11">Pressing (PPDA)</text>
+  <rect x="54" y="294" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="54" y="294" width="130" height="8" rx="4" fill="#E3B341"/>
+  <text x="242" y="303" fill="#E3B341" font-size="11">7.4</text>
+  <!-- Monaco Card -->
+  <rect x="440" y="70" width="390" height="300" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <rect x="440" y="70" width="390" height="48" rx="10" fill="#21262D"/>
+  <circle cx="470" cy="94" r="16" fill="#D81920"/>
+  <text x="463" y="99" fill="white" font-size="9">MCO</text>
+  <text x="496" y="98" fill="white" font-size="15" font-weight="700">AS Monaco</text>
+  <rect x="750" y="80" width="62" height="22" rx="11" fill="#58A6FF" opacity="0.2"/>
+  <text x="756" y="95" fill="#58A6FF" font-size="11">2e · 71pts</text>
+  <text x="464" y="148" fill="#8B949E" font-size="11">BUTS MARQUÉS</text>
+  <text x="464" y="174" fill="#3FB950" font-size="28" font-weight="700">68</text>
+  <text x="550" y="148" fill="#8B949E" font-size="11">BUTS ENCAISSÉS</text>
+  <text x="550" y="174" fill="#3FB950" font-size="28" font-weight="700">22</text>
+  <text x="650" y="148" fill="#8B949E" font-size="11">POSSESSION</text>
+  <text x="650" y="174" fill="#58A6FF" font-size="28" font-weight="700">54%</text>
+  <text x="464" y="210" fill="#8B949E" font-size="11">Tirs / match</text>
+  <rect x="464" y="218" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="464" y="218" width="130" height="8" rx="4" fill="#3FB950"/>
+  <text x="652" y="227" fill="#3FB950" font-size="11">14.6</text>
+  <text x="464" y="248" fill="#8B949E" font-size="11">Passes réussies / match</text>
+  <rect x="464" y="256" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="464" y="256" width="140" height="8" rx="4" fill="#58A6FF"/>
+  <text x="652" y="265" fill="#58A6FF" font-size="11">468</text>
+  <text x="464" y="286" fill="#8B949E" font-size="11">Pressing (PPDA)</text>
+  <rect x="464" y="294" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="464" y="294" width="152" height="8" rx="4" fill="#E3B341"/>
+  <text x="652" y="303" fill="#E3B341" font-size="11">6.1</text>
+  <!-- Lyon Card -->
+  <rect x="850" y="70" width="400" height="300" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <rect x="850" y="70" width="400" height="48" rx="10" fill="#21262D"/>
+  <circle cx="880" cy="94" r="16" fill="#FF6600"/>
+  <text x="874" y="99" fill="white" font-size="9">LYO</text>
+  <text x="906" y="98" fill="white" font-size="15" font-weight="700">Olympique Lyonnais</text>
+  <rect x="1160" y="80" width="62" height="22" rx="11" fill="#FF7B72" opacity="0.2"/>
+  <text x="1166" y="95" fill="#FF7B72" font-size="11">3e · 66pts</text>
+  <text x="874" y="148" fill="#8B949E" font-size="11">BUTS MARQUÉS</text>
+  <text x="874" y="174" fill="#3FB950" font-size="28" font-weight="700">61</text>
+  <text x="960" y="148" fill="#8B949E" font-size="11">BUTS ENCAISSÉS</text>
+  <text x="960" y="174" fill="#FF7B72" font-size="28" font-weight="700">38</text>
+  <text x="1060" y="148" fill="#8B949E" font-size="11">POSSESSION</text>
+  <text x="1060" y="174" fill="#58A6FF" font-size="28" font-weight="700">57%</text>
+  <text x="874" y="210" fill="#8B949E" font-size="11">Tirs / match</text>
+  <rect x="874" y="218" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="874" y="218" width="118" height="8" rx="4" fill="#3FB950"/>
+  <text x="1062" y="227" fill="#3FB950" font-size="11">13.3</text>
+  <text x="874" y="248" fill="#8B949E" font-size="11">Passes réussies / match</text>
+  <rect x="874" y="256" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="874" y="256" width="148" height="8" rx="4" fill="#58A6FF"/>
+  <text x="1062" y="265" fill="#58A6FF" font-size="11">492</text>
+  <text x="874" y="286" fill="#8B949E" font-size="11">Pressing (PPDA)</text>
+  <rect x="874" y="294" width="180" height="8" rx="4" fill="#30363D"/>
+  <rect x="874" y="294" width="110" height="8" rx="4" fill="#E3B341"/>
+  <text x="1062" y="303" fill="#E3B341" font-size="11">8.9</text>
+  <!-- Possession comparison bar chart -->
+  <rect x="30" y="386" width="820" height="314" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="54" y="418" fill="white" font-size="14" font-weight="600">Comparaison possession — Top 5</text>
+  <text x="54" y="466" fill="#8B949E" font-size="12">PSG</text>
+  <rect x="130" y="454" width="600" height="18" rx="4" fill="#21262D"/>
+  <rect x="130" y="454" width="372" height="18" rx="4" fill="#003087" opacity="0.8"/>
+  <text x="738" y="467" fill="#8B949E" font-size="12">62%</text>
+  <text x="54" y="504" fill="#8B949E" font-size="12">Lyon</text>
+  <rect x="130" y="492" width="600" height="18" rx="4" fill="#21262D"/>
+  <rect x="130" y="492" width="342" height="18" rx="4" fill="#FF6600" opacity="0.8"/>
+  <text x="738" y="505" fill="#8B949E" font-size="12">57%</text>
+  <text x="54" y="542" fill="#8B949E" font-size="12">Monaco</text>
+  <rect x="130" y="530" width="600" height="18" rx="4" fill="#21262D"/>
+  <rect x="130" y="530" width="324" height="18" rx="4" fill="#D81920" opacity="0.8"/>
+  <text x="738" y="543" fill="#8B949E" font-size="12">54%</text>
+  <text x="54" y="580" fill="#8B949E" font-size="12">Marseille</text>
+  <rect x="130" y="568" width="600" height="18" rx="4" fill="#21262D"/>
+  <rect x="130" y="568" width="306" height="18" rx="4" fill="#0056A2" opacity="0.8"/>
+  <text x="738" y="581" fill="#8B949E" font-size="12">51%</text>
+  <text x="54" y="618" fill="#8B949E" font-size="12">Lille</text>
+  <rect x="130" y="606" width="600" height="18" rx="4" fill="#21262D"/>
+  <rect x="130" y="606" width="288" height="18" rx="4" fill="#1A1A2E" opacity="0.9"/>
+  <text x="738" y="619" fill="#8B949E" font-size="12">48%</text>
+  <!-- xG panel -->
+  <rect x="868" y="386" width="382" height="314" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="896" y="418" fill="white" font-size="14" font-weight="600">Expected Goals (xG)</text>
+  <line x1="896" y1="428" x2="1228" y2="428" stroke="#30363D"/>
+  <text x="896" y="452" fill="#8B949E" font-size="11">ÉQUIPE</text>
+  <text x="1060" y="452" fill="#8B949E" font-size="11">xG POUR</text>
+  <text x="1150" y="452" fill="#8B949E" font-size="11">xG CONTRE</text>
+  <text x="896" y="480" fill="white" font-size="13">PSG</text>
+  <text x="1060" y="480" fill="#3FB950" font-size="13" font-weight="600">2.61</text>
+  <text x="1165" y="480" fill="#E53935" font-size="13">0.82</text>
+  <text x="896" y="510" fill="white" font-size="13">Monaco</text>
+  <text x="1060" y="510" fill="#3FB950" font-size="13" font-weight="600">2.04</text>
+  <text x="1165" y="510" fill="#3FB950" font-size="13">0.65</text>
+  <text x="896" y="540" fill="white" font-size="13">Lyon</text>
+  <text x="1060" y="540" fill="#58A6FF" font-size="13" font-weight="600">1.85</text>
+  <text x="1165" y="540" fill="#E3B341" font-size="13">1.12</text>
+  <text x="896" y="570" fill="white" font-size="13">Marseille</text>
+  <text x="1060" y="570" fill="#58A6FF" font-size="13" font-weight="600">1.72</text>
+  <text x="1165" y="570" fill="#E3B341" font-size="13">1.24</text>
+  <text x="896" y="600" fill="white" font-size="13">Lille</text>
+  <text x="1060" y="600" fill="#E3B341" font-size="13" font-weight="600">1.48</text>
+  <text x="1165" y="600" fill="#3FB950" font-size="13">1.18</text>
+  <text x="896" y="680" fill="#3FB950" font-size="11" font-family="monospace">football_bot.py · xG via Understat API</text>
+</svg>
