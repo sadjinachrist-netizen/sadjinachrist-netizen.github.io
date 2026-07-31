@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SADJINA Christ — Data & Dev</title>
+  <title>SADJINA Christ — Data &amp; Développeur</title>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
   <style>
     :root {
@@ -437,6 +437,16 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
     }
+
+        .project-links { margin-bottom: 1rem; }
+    .project-link {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--accent2); text-decoration: none;
+      border: 1px solid rgba(123,92,250,0.3); border-radius: 2px;
+      padding: 0.4rem 0.8rem; transition: all 0.2s;
+    }
+    .project-link:hover { border-color: var(--accent2); background: rgba(123,92,250,0.08); }
     .status-dot {
       width: 6px; height: 6px;
       border-radius: 50%;
@@ -722,9 +732,9 @@
       <span class="line"><span class="accent">Christ.</span></span>
     </h1>
 
-    <p class="hero-desc">
-      Étudiant en <strong>Licence 3 Maths-Informatique</strong> à l'UCAO.<br/>
-      Passionné par <em>l'analyse de données</em>, les statistiques et les technologies numériques au service des <strong>ONG et organisations internationales</strong>.
+        <p class="hero-desc">
+      Titulaire d'une <strong>Licence en Mathématiques-Informatique</strong> à l'Université Catholique de l'Afrique de l'Ouest (UCAO-UUT).<br/>
+      Passionné par <em>l'analyse de données</em>, les statistiques, le <strong>développement web &amp; mobile</strong>, la programmation ainsi que les nouvelles technologies.
     </p>
 
     <div class="hero-cta">
@@ -747,22 +757,22 @@
     </div>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>
-          Je suis <strong>SADJINA Christ</strong>, étudiant en 3ème année de Licence en Mathématiques-Informatique à l'<em>Université Catholique de l'Afrique de l'Ouest (UCAO)</em>.
+                <p>
+          Je suis <strong>SADJINA Christ</strong>, titulaire d'une Licence en Mathématiques-Informatique à l'<em>Université Catholique de l'Afrique de l'Ouest (UCAO-UUT)</em>.
         </p>
         <p>
-          Mon moteur : utiliser les <strong>données et les technologies</strong> pour résoudre des problèmes concrets — notamment dans le secteur humanitaire, les ONG et les organisations à impact social.
+          Mon moteur : utiliser les <strong>données et les technologies</strong> pour résoudre des problèmes concrets — du <em>modèle statistique</em> à l'<em>application web &amp; mobile</em>.
         </p>
         <p>
-          J'aime construire des outils qui combinent <strong>rigueur analytique</strong> et expérience utilisateur soignée. Du modèle statistique à l'application web, je m'efforce d'aller du bout en bout.
+          J'aime construire des outils qui combinent <strong>rigueur analytique</strong> et expérience utilisateur soignée, en allant du <strong>back-end au front-end</strong> — du besoin à la mise en production.
         </p>
-        <div class="about-tags">
+                <div class="about-tags">
           <span class="tag">Analyse de données</span>
           <span class="tag">Statistiques</span>
-          <span class="tag">ONG & Impact social</span>
-          <span class="tag">Développement logiciel</span>
+          <span class="tag">Développement web</span>
+          <span class="tag">Développement mobile</span>
+          <span class="tag">Full-Stack</span>
           <span class="tag">Modélisation</span>
-          <span class="tag">Visualisation</span>
         </div>
       </div>
       <div class="about-visual reveal">
@@ -819,6 +829,31 @@
         <div class="skill-name">UML & Modélisation</div>
         <div class="skill-level">Conception · Architecture</div>
       </div>
+            <div class="skill-item">
+        <div class="skill-icon">⚛️</div>
+        <div class="skill-name">React</div>
+        <div class="skill-level">Front-end · SPA</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-name">Laravel</div>
+        <div class="skill-level">Back-end · API</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">🐘</div>
+        <div class="skill-name">PostgreSQL</div>
+        <div class="skill-level">BDD Relationnelle</div>
+      </div>
+            <div class="skill-item">
+        <div class="skill-icon">🎸</div>
+        <div class="skill-name">Django</div>
+        <div class="skill-level">Back-end · Python</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">📱</div>
+        <div class="skill-name">Flutter</div>
+        <div class="skill-level">Mobile · Cross-platform</div>
+      </div>
     </div>
   </section>
 
@@ -831,8 +866,54 @@
     </div>
     <div class="projects-grid">
 
-      <div class="project-card has-preview reveal" onclick="openModal('ongtrack')">
+            <div class="project-card reveal">
         <div class="project-num">Projet 001</div>
+        <h3 class="project-title">DevThèque</h3>
+        <p class="project-desc">Plateforme de partage de savoir tech : articles par catégories, rôles &amp; permissions, commentaires/likes, notifications, messagerie privée et stockage d'images cloud (Cloudinary). Déployée en production.</p>
+        <div class="project-techs">
+          <span class="tech-badge">Laravel</span>
+          <span class="tech-badge">Tailwind CSS</span>
+          <span class="tech-badge">PostgreSQL</span>
+        </div>
+        <div class="project-links">
+          <a href="https://devtheque.onrender.com/articles" target="_blank" class="project-link">↗ Voir le site</a>
+        </div>
+        <span class="project-status status-done">
+          <span class="status-dot"></span>Terminé
+        </span>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">Projet 002</div>
+        <h3 class="project-title">NBF_RH <span style="font-size:0.7rem;color:var(--muted)">(en cours)</span></h3>
+        <p class="project-desc">Application web de gestion et de suivi des ressources humaines : recrutement (offres, candidatures, entretiens notés, classement automatique), gestion du personnel et des congés, avec authentification par rôle et statistiques.</p>
+        <div class="project-techs">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Laravel</span>
+          <span class="tech-badge">MySQL</span>
+        </div>
+        <span class="project-status status-wip">
+          <span class="status-dot"></span>En cours
+        </span>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">Projet 003</div>
+        <h3 class="project-title">ArtisanConnect <span style="font-size:0.7rem;color:var(--muted)">(en cours)</span></h3>
+        <p class="project-desc">Application mobile de mise en relation artisans / clients au Togo : géolocalisation des artisans, prise de contact et paiement par Mobile Money.</p>
+        <div class="project-techs">
+          <span class="tech-badge">React Native</span>
+          <span class="tech-badge">Expo</span>
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">PostgreSQL</span>
+        </div>
+        <span class="project-status status-wip">
+          <span class="status-dot"></span>En cours
+        </span>
+      </div>
+
+      <div class="project-card has-preview reveal" onclick="openModal('ongtrack')">
+        <div class="project-num">Projet 004</div>
         <h3 class="project-title">ONGTrack</h3>
         <p class="project-desc">Application web de gestion et suivi de projets ONG. Suivi des projets, bénéficiaires et activités terrain avec gestion des utilisateurs, génération de rapports PDF et tableaux statistiques.</p>
         <div class="project-techs">
@@ -840,14 +921,14 @@
           <span class="tech-badge">PostgreSQL</span>
           <span class="tech-badge">Python</span>
         </div>
-        <span class="project-status status-wip">
-          <span class="status-dot"></span>En cours
+        <span class="project-status status-done">
+          <span class="status-dot"></span>Terminé
         </span>
         <div class="preview-hint">⊞ Voir les captures</div>
       </div>
 
       <div class="project-card has-preview reveal" onclick="openModal('reclamations')">
-        <div class="project-num">Projet 002</div>
+        <div class="project-num">Projet 005</div>
         <h3 class="project-title">Gestion de Réclamations</h3>
         <p class="project-desc">Système web de création, suivi et traitement de tickets avec notifications en temps réel, gestion des utilisateurs et tableaux de bord statistiques.</p>
         <div class="project-techs">
@@ -862,7 +943,7 @@
       </div>
 
       <div class="project-card has-preview reveal" onclick="openModal('lonlon')">
-        <div class="project-num">Projet 003</div>
+        <div class="project-num">Projet 006</div>
         <h3 class="project-title">App Mobile de Rencontres</h3>
         <p class="project-desc">Application de matching avec authentification, gestion des profils utilisateurs et système de messagerie en temps réel.</p>
         <div class="project-techs">
@@ -876,7 +957,7 @@
       </div>
 
       <div class="project-card has-preview reveal" onclick="openModal('quincaillerie')">
-        <div class="project-num">Projet 004</div>
+        <div class="project-num">Projet 007</div>
         <h3 class="project-title">Gestion de Quincaillerie</h3>
         <p class="project-desc">Application desktop de gestion des stocks et des ventes avec interface utilisateur et base de données relationnelle.</p>
         <div class="project-techs">
@@ -890,7 +971,7 @@
       </div>
 
       <div class="project-card has-preview reveal" onclick="openModal('football')">
-        <div class="project-num">Projet 005</div>
+        <div class="project-num">Projet 008</div>
         <h3 class="project-title">Bot d'Analyse Football</h3>
         <p class="project-desc">Bot Python de collecte et traitement de données footballistiques avec calculs statistiques automatisés.</p>
         <div class="project-techs">
@@ -904,7 +985,7 @@
       </div>
 
       <div class="project-card reveal">
-        <div class="project-num">Projet 006</div>
+        <div class="project-num">Projet 009</div>
         <h3 class="project-title">Bibliothèque Universitaire</h3>
         <p class="project-desc">Modélisation conceptuelle et relationnelle d'un système de gestion des emprunts, adhérents et ouvrages avec implantation SQL complète.</p>
         <div class="project-techs">

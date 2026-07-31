@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="white">
+  <!-- Dossier arrière (haut droite) -->
+  <rect x="220" y="60" width="212" height="160" rx="40"/>
+  <!-- Dossier milieu -->
+  <rect x="148" y="108" width="212" height="160" rx="40"/>
+  <!-- Dossier avant (principal) -->
+  <rect x="60" y="200" width="330" height="250" rx="48"/>
+  <!-- Onglet du dossier avant -->
+  <path d="M60 248 Q60 200 108 200 H220 Q240 200 248 220 L260 248 Z"/>
+  <!-- Lignes intérieures -->
+  <rect x="100" y="310" width="130" height="28" rx="14"/>
+  <rect x="100" y="360" width="100" height="24" rx="12"/>
+</svg>
