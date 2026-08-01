@@ -1047,21 +1047,24 @@
           </a>
         </div>
       </div>
-      <div class="contact-form reveal">
+        <form class="contact-form reveal" id="contactForm" onsubmit="handleSubmit(event)">
+        <input type="hidden" name="access_key" value="6ee9c936-6b3d-45d5-a29f-e188c1e03e29" />
         <div class="form-group">
           <label for="name">Nom</label>
-          <input type="text" id="name" placeholder="Votre nom"/>
+          <input type="text" id="name" name="name" placeholder="Votre nom" required />
         </div>
         <div class="form-group">
           <label for="email">Email</label>
-          <input type="email" id="email" placeholder="votre@email.com"/>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" required />
         </div>
         <div class="form-group">
           <label for="message">Message</label>
-          <textarea id="message" placeholder="Votre message..."></textarea>
+          <textarea id="message" name="message" placeholder="Votre message..." required></textarea>
         </div>
-        <button class="form-submit" onclick="handleSubmit()">Envoyer →</button>
-      </div>
+        <button type="submit" class="form-submit">Envoyer →</button>
+        <p id="formStatus" style="font-size:0.72rem;margin-top:0.5rem;color:var(--muted);"></p>
+      </form>
+
     </div>
   </section>
 
@@ -1248,12 +1251,30 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
     // FORM
-    function handleSubmit() {
-      const name = document.getElementById('name').value;
-      const email = document.getElementById('email').value;
-      const msg = document.getElementById('message').value;
-      if (!name || !email || !msg) { alert('Merci de remplir tous les champs.'); return; }
-      window.location.href = `mailto:sadjinachrist@gmail.com?subject=Message de ${name}&body=${msg}%0A%0AEnvoyé par: ${email}`;
+       async function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const status = document.getElementById('formStatus');
+      status.textContent = 'Envoi en cours…';
+      status.style.color = 'var(--muted)';
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: new FormData(form),
+        });
+        const data = await res.json();
+        if (data.success) {
+          status.textContent = '✓ Message envoyé, merci ! Je vous réponds vite.';
+          status.style.color = 'var(--accent)';
+          form.reset();
+        } else {
+          status.textContent = '✗ Une erreur est survenue. Écrivez-moi directement par email.';
+          status.style.color = 'var(--accent3)';
+        }
+      } catch {
+        status.textContent = '✗ Erreur réseau. Écrivez-moi directement par email.';
+        status.style.color = 'var(--accent3)';
+      }
     }
   </script>
 </body>
