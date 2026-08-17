@@ -864,10 +864,29 @@
       <h2 class="section-title">Projets</h2>
       <div class="section-line"></div>
     </div>
-    <div class="projects-grid">
+   
+        <div class="projects-grid">
 
-            <div class="project-card reveal">
+      <div class="project-card reveal">
         <div class="project-num">Projet 001</div>
+        <h3 class="project-title">Kaya</h3>
+        <p class="project-desc">Plateforme de gestion et de suivi de projets humanitaires : conventions bailleurs et exécution budgétaire, cadre logique et indicateurs, bénéficiaires et collecte terrain, cartographie et exports. Habilitations par rôle et par périmètre, pseudonymisation des données personnelles, journal d'audit immuable. Déployée avec sept comptes de démonstration.</p>
+        <div class="project-techs">
+          <span class="tech-badge">Django REST</span>
+          <span class="tech-badge">Next.js</span>
+          <span class="tech-badge">TypeScript</span>
+          <span class="tech-badge">PostgreSQL</span>
+        </div>
+        <div class="project-links">
+          <a href="https://kaya-cyan.vercel.app" target="_blank" class="project-link">↗ Voir la plateforme</a>
+        </div>
+        <span class="project-status status-done">
+          <span class="status-dot"></span>En production
+        </span>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">Projet 002</div>
         <h3 class="project-title">DevThèque</h3>
         <p class="project-desc">Plateforme de partage de savoir tech : articles par catégories, rôles &amp; permissions, commentaires/likes, notifications, messagerie privée et stockage d'images cloud (Cloudinary). Déployée en production.</p>
         <div class="project-techs">
@@ -884,7 +903,7 @@
       </div>
 
       <div class="project-card reveal">
-        <div class="project-num">Projet 002</div>
+        <div class="project-num">Projet 003</div>
         <h3 class="project-title">NBF_RH <span style="font-size:0.7rem;color:var(--muted)">(en cours)</span></h3>
         <p class="project-desc">Application web de gestion et de suivi des ressources humaines : recrutement (offres, candidatures, entretiens notés, classement automatique), gestion du personnel et des congés, avec authentification par rôle et statistiques.</p>
         <div class="project-techs">
@@ -898,7 +917,7 @@
       </div>
 
       <div class="project-card reveal">
-        <div class="project-num">Projet 003</div>
+        <div class="project-num">Projet 004</div>
         <h3 class="project-title">ArtisanConnect <span style="font-size:0.7rem;color:var(--muted)">(en cours)</span></h3>
         <p class="project-desc">Application mobile de mise en relation artisans / clients au Togo : géolocalisation des artisans, prise de contact et paiement par Mobile Money.</p>
         <div class="project-techs">
@@ -910,21 +929,6 @@
         <span class="project-status status-wip">
           <span class="status-dot"></span>En cours
         </span>
-      </div>
-
-      <div class="project-card has-preview reveal" onclick="openModal('ongtrack')">
-        <div class="project-num">Projet 004</div>
-        <h3 class="project-title">ONGTrack</h3>
-        <p class="project-desc">Application web de gestion et suivi de projets ONG. Suivi des projets, bénéficiaires et activités terrain avec gestion des utilisateurs, génération de rapports PDF et tableaux statistiques.</p>
-        <div class="project-techs">
-          <span class="tech-badge">Django</span>
-          <span class="tech-badge">PostgreSQL</span>
-          <span class="tech-badge">Python</span>
-        </div>
-        <span class="project-status status-done">
-          <span class="status-dot"></span>Terminé
-        </span>
-        <div class="preview-hint">⊞ Voir les captures</div>
       </div>
 
       <div class="project-card has-preview reveal" onclick="openModal('reclamations')">
@@ -1139,19 +1143,7 @@
 
     // MODAL & CAROUSEL
     const PROJECTS = {
-      ongtrack: {
-        title: 'ONGTrack — Aperçu',
-        slides: [
-          { src: 'screenshots/ongtrack/login.png',                  caption: '01 — Page de connexion' },
-          { src: 'screenshots/ongtrack/dashboard-responsable.png',  caption: '02 — Dashboard Responsable' },
-          { src: 'screenshots/ongtrack/projets.png',                caption: '03 — Gestion des projets' },
-          { src: 'screenshots/ongtrack/dashboard-agent.png',        caption: '04 — Dashboard Agent terrain' },
-          { src: 'screenshots/ongtrack/beneficiaires.png',          caption: '05 — Gestion des bénéficiaires' },
-          { src: 'screenshots/ongtrack/activité-agent.png',         caption: '06 — Activités Agent' },
-          { src: 'screenshots/ongtrack/rapports.png',               caption: '07 — Rapports' },
-          { src: 'screenshots/ongtrack/admin.png',                  caption: '08 — Administration' },
-        ]
-      },
+      
       quincaillerie: {
         title: 'Gestion de Quincaillerie — Aperçu',
         slides: [
